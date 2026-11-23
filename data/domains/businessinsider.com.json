@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "businessinsider.com",
   "category": "news",
   "robots_url": "https://businessinsider.com/robots.txt",
@@ -25,8 +25,8 @@
     "Diffbot": "blocked",
     "Omgilibot": "partial",
     "Amazonbot": "partial",
-    "meta-externalagent": "partial",
-    "meta-externalfetcher": "partial",
+    "meta-externalagent": "blocked",
+    "meta-externalfetcher": "blocked",
     "Timpibot": "blocked",
     "YouBot": "partial",
     "ImagesiftBot": "partial",
@@ -39,6 +39,8 @@
     "CCBot",
     "Bytespider",
     "Diffbot",
+    "meta-externalagent",
+    "meta-externalfetcher",
     "Timpibot"
   ],
   "rules": {
@@ -121,6 +123,22 @@
       "total_allow": 0
     },
     "anthropic-ai": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [],
+      "total": 1,
+      "total_allow": 0
+    },
+    "meta-externalagent": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [],
+      "total": 1,
+      "total_allow": 0
+    },
+    "meta-externalfetcher": {
       "disallow": [
         "/"
       ],

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "disneyplus.com",
   "category": "media",
   "robots_url": "https://disneyplus.com/robots.txt",
@@ -78,12 +78,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "Applebot-Extended": {
@@ -106,12 +108,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "Bytespider": {
@@ -134,12 +138,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "CCBot": {
@@ -162,12 +168,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "ChatGPT-User": {
@@ -190,12 +198,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "ClaudeBot": {
@@ -218,12 +228,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "DuckAssistBot": {
@@ -246,12 +258,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "GPTBot": {
@@ -274,12 +288,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "Google-Extended": {
@@ -302,12 +318,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "OAI-SearchBot": {
@@ -330,12 +348,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "PerplexityBot": {
@@ -358,12 +378,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     },
     "YouBot": {
@@ -386,12 +408,14 @@
         "/*/enter-password",
         "/create-password",
         "/*/create-password",
+        "/identity/login",
+        "/*/identity/login",
         "/welcome/responder"
       ],
       "allow": [
         "/"
       ],
-      "total": 19,
+      "total": 21,
       "total_allow": 1
     }
   }

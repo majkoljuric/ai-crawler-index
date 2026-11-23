@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "canva.com",
   "category": "software",
   "robots_url": "https://canva.com/robots.txt",
@@ -154,7 +154,6 @@
         "/ar/",
         "/ar_ae/",
         "/ar_sa/",
-        "/en_ph/",
         "/cdn-cgi/",
         "/*/login/verify-email",
         "/M/"
@@ -163,7 +162,7 @@
         "/templates/classroom-decoration",
         "/t/E"
       ],
-      "total": 106,
+      "total": 105,
       "total_allow": 2
     },
     "Ai2Bot": {

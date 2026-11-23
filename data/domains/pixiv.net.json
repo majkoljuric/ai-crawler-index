@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "pixiv.net",
   "category": "other",
   "robots_url": "https://pixiv.net/robots.txt",
@@ -36,14 +36,20 @@
   "named": [
     "GPTBot",
     "ClaudeBot",
+    "Claude-Web",
     "anthropic-ai",
     "Google-Extended",
     "Applebot-Extended",
     "CCBot",
+    "Bytespider",
     "cohere-ai",
+    "cohere-training-data-crawler",
     "Diffbot",
     "Omgilibot",
-    "meta-externalagent"
+    "Amazonbot",
+    "meta-externalagent",
+    "Timpibot",
+    "Ai2Bot"
   ],
   "rules": {
     "*": {
@@ -78,6 +84,16 @@
       "total": 22,
       "total_allow": 2
     },
+    "Amazonbot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/info.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    },
     "Applebot-Extended": {
       "disallow": [
         "/"
@@ -88,7 +104,27 @@
       "total": 1,
       "total_allow": 1
     },
+    "Bytespider": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/info.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    },
     "CCBot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/info.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    },
+    "Claude-Web": {
       "disallow": [
         "/"
       ],
@@ -138,6 +174,16 @@
       "total": 1,
       "total_allow": 1
     },
+    "Timpibot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/info.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    },
     "anthropic-ai": {
       "disallow": [
         "/"
@@ -149,6 +195,16 @@
       "total_allow": 1
     },
     "cohere-ai": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/info.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    },
+    "cohere-training-data-crawler": {
       "disallow": [
         "/"
       ],

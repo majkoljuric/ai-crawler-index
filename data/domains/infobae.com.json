@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "infobae.com",
   "category": "other",
   "robots_url": "https://infobae.com/robots.txt",
@@ -37,10 +37,11 @@
   "rules": {
     "*": {
       "disallow": [
-        "/buscador"
+        "/buscador",
+        "/metrics"
       ],
       "allow": [],
-      "total": 1,
+      "total": 2,
       "total_allow": 0
     }
   }

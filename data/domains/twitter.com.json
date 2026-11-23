@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "twitter.com",
   "category": "social",
   "robots_url": "https://twitter.com/robots.txt",
@@ -15,7 +15,7 @@
     "anthropic-ai": "blocked",
     "Google-Extended": "partial",
     "GoogleOther": "blocked",
-    "Applebot-Extended": "blocked",
+    "Applebot-Extended": "partial",
     "CCBot": "blocked",
     "Bytespider": "blocked",
     "PerplexityBot": "blocked",
@@ -35,6 +35,7 @@
   },
   "named": [
     "Google-Extended",
+    "Applebot-Extended",
     "meta-externalagent",
     "meta-externalfetcher"
   ],
@@ -46,6 +47,14 @@
       ],
       "allow": [],
       "total": 2,
+      "total_allow": 0
+    },
+    "Applebot-Extended": {
+      "disallow": [
+        "*"
+      ],
+      "allow": [],
+      "total": 1,
       "total_allow": 0
     },
     "Google-Extended": {

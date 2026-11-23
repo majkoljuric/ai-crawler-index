@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "theatlantic.com",
   "category": "news",
   "robots_url": "https://theatlantic.com/robots.txt",
@@ -10,213 +10,274 @@
     "GPTBot": "partial",
     "ChatGPT-User": "partial",
     "OAI-SearchBot": "partial",
-    "ClaudeBot": "blocked",
-    "Claude-Web": "blocked",
-    "anthropic-ai": "blocked",
-    "Google-Extended": "blocked",
+    "ClaudeBot": "partial",
+    "Claude-Web": "partial",
+    "anthropic-ai": "partial",
+    "Google-Extended": "partial",
     "GoogleOther": "partial",
-    "Applebot-Extended": "blocked",
-    "CCBot": "blocked",
-    "Bytespider": "blocked",
+    "Applebot-Extended": "partial",
+    "CCBot": "partial",
+    "Bytespider": "partial",
     "PerplexityBot": "partial",
     "Perplexity-User": "partial",
     "cohere-ai": "blocked",
-    "cohere-training-data-crawler": "partial",
-    "Diffbot": "blocked",
-    "Omgilibot": "blocked",
+    "cohere-training-data-crawler": "blocked",
+    "Diffbot": "partial",
+    "Omgilibot": "partial",
     "Amazonbot": "partial",
-    "meta-externalagent": "blocked",
-    "meta-externalfetcher": "blocked",
-    "Timpibot": "blocked",
+    "meta-externalagent": "partial",
+    "meta-externalfetcher": "partial",
+    "Timpibot": "partial",
     "YouBot": "partial",
     "ImagesiftBot": "partial",
     "Ai2Bot": "partial",
     "DuckAssistBot": "partial"
   },
   "named": [
-    "GPTBot",
-    "ChatGPT-User",
-    "OAI-SearchBot",
     "ClaudeBot",
     "Claude-Web",
     "anthropic-ai",
     "Google-Extended",
+    "GoogleOther",
     "Applebot-Extended",
     "CCBot",
     "Bytespider",
     "PerplexityBot",
     "Perplexity-User",
     "cohere-ai",
+    "cohere-training-data-crawler",
     "Diffbot",
     "Omgilibot",
-    "Amazonbot",
-    "meta-externalagent",
-    "meta-externalfetcher",
     "Timpibot",
+    "YouBot",
+    "Ai2Bot",
     "DuckAssistBot"
   ],
   "rules": {
     "*": {
       "disallow": [
-        "/magazine/archive/2010/11/letters-to-the-editor/308258/",
-        "/magazine/archive/2010/11/letters-to-the-editor/308258/*",
-        "/ab/*",
+        "/search/?*q=",
         "/video/embed/",
-        "/zephr/*",
-        "/video/iframe/*",
-        "/search/?*q=*",
-        "/magazine/archive/2001/02/bill-clinton-and-his-consequences/303383/*"
+        "/video/iframe/",
+        "/zephr/"
       ],
       "allow": [
-        "/magazine/archive/2001/02/bill-clinton-and-his-consequences/303383/$",
         "/"
       ],
-      "total": 8,
-      "total_allow": 2
-    },
-    "Amazonbot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [
-        "/feed/*"
-      ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Applebot-Extended": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 5
     },
     "Bytespider": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 5
     },
     "CCBot": {
       "disallow": [
         "/"
       ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "ChatGPT-User": {
-      "disallow": [
-        "/ab/*",
-        "/video/embed/",
-        "/zephr/*",
-        "/video/iframe/*",
-        "/search/?*q=*"
-      ],
       "allow": [
-        "/"
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
       ],
-      "total": 5,
-      "total_allow": 1
+      "total": 1,
+      "total_allow": 5
     },
     "Claude-Web": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 5
     },
     "ClaudeBot": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 5
     },
     "Diffbot": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 5
     },
     "DuckAssistBot": {
       "disallow": [
-        "/ab/*",
-        "/video/embed/",
-        "/zephr/*",
-        "/video/iframe/*",
-        "/search/?*q=*"
-      ],
-      "allow": [
         "/"
       ],
-      "total": 5,
-      "total_allow": 1
-    },
-    "GPTBot": {
-      "disallow": [
-        "/ab/*",
-        "/video/embed/",
-        "/zephr/*",
-        "/video/iframe/*",
-        "/search/?*q=*"
-      ],
       "allow": [
-        "/"
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
       ],
-      "total": 5,
-      "total_allow": 1
+      "total": 1,
+      "total_allow": 5
     },
     "Google-Extended": {
       "disallow": [
         "/"
       ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "OAI-SearchBot": {
-      "disallow": [
-        "/ab/*",
-        "/video/embed/",
-        "/zephr/*",
-        "/video/iframe/*",
-        "/search/?*q=*"
-      ],
       "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
+    },
+    "GoogleOther": {
+      "disallow": [
         "/"
       ],
-      "total": 5,
-      "total_allow": 1
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
+    },
+    "Omgilibot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
     },
     "Perplexity-User": {
       "disallow": [
         "/"
       ],
       "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
         "/sponsored/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 5
     },
     "PerplexityBot": {
       "disallow": [
         "/"
       ],
       "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
         "/sponsored/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 5
+    },
+    "Timpibot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
+    },
+    "YouBot": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
     },
     "anthropic-ai": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [
+        "/advertising/",
+        "/author/",
+        "/history/",
+        "/press-releases/",
+        "/sponsored/"
+      ],
+      "total": 1,
+      "total_allow": 5
+    },
+    "cohere-ai": {
       "disallow": [
         "/"
       ],
@@ -224,7 +285,7 @@
       "total": 1,
       "total_allow": 0
     },
-    "cohere-ai": {
+    "cohere-training-data-crawler": {
       "disallow": [
         "/"
       ],

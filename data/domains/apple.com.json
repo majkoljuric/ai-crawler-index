@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "apple.com",
   "category": "software",
   "robots_url": "https://apple.com/robots.txt",
   "http_status": 200,
   "fetch_error": null,
   "bots": {
-    "GPTBot": "partial",
-    "ChatGPT-User": "partial",
-    "OAI-SearchBot": "partial",
+    "GPTBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "OAI-SearchBot": "allowed",
     "ClaudeBot": "partial",
     "Claude-Web": "partial",
     "anthropic-ai": "partial",
@@ -33,7 +33,11 @@
     "Ai2Bot": "partial",
     "DuckAssistBot": "partial"
   },
-  "named": [],
+  "named": [
+    "GPTBot",
+    "ChatGPT-User",
+    "OAI-SearchBot"
+  ],
   "rules": {
     "*": {
       "disallow": [
@@ -47,6 +51,33 @@
       ],
       "total": 4,
       "total_allow": 1
+    },
+    "ChatGPT-User": {
+      "disallow": [],
+      "allow": [
+        "/*shop/browse/overlay/*",
+        "/*shop/iphone/payments/overlay/*"
+      ],
+      "total": 0,
+      "total_allow": 2
+    },
+    "GPTBot": {
+      "disallow": [],
+      "allow": [
+        "/*shop/browse/overlay/*",
+        "/*shop/iphone/payments/overlay/*"
+      ],
+      "total": 0,
+      "total_allow": 2
+    },
+    "OAI-SearchBot": {
+      "disallow": [],
+      "allow": [
+        "/*shop/browse/overlay/*",
+        "/*shop/iphone/payments/overlay/*"
+      ],
+      "total": 0,
+      "total_allow": 2
     }
   }
 }

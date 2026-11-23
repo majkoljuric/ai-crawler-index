@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "att.com",
   "category": "other",
   "robots_url": "https://att.com/robots.txt",
@@ -112,6 +112,7 @@
         "/privacy/policy/",
         "/global-search/search*",
         "/mktg/",
+        "/mkgtg1/",
         "/olam/passthroughAction.myworld*",
         "/olam/loginAction.olamexecute",
         "/olam/IdentityFailureAction.olamexecute*",
@@ -188,7 +189,7 @@
         "/es-us/buy/bundles?product_suite=NBB",
         "/es-us/mktg/v1/_next/"
       ],
-      "total": 124,
+      "total": 125,
       "total_allow": 24
     }
   }

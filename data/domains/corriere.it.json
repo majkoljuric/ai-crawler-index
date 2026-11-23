@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "corriere.it",
   "category": "news",
   "robots_url": "https://corriere.it/robots.txt",
@@ -19,13 +19,13 @@
     "CCBot": "blocked",
     "Bytespider": "blocked",
     "PerplexityBot": "partial",
-    "Perplexity-User": "blocked",
+    "Perplexity-User": "partial",
     "cohere-ai": "blocked",
     "cohere-training-data-crawler": "blocked",
     "Diffbot": "blocked",
     "Omgilibot": "blocked",
     "Amazonbot": "allowed",
-    "meta-externalagent": "blocked",
+    "meta-externalagent": "partial",
     "meta-externalfetcher": "partial",
     "Timpibot": "blocked",
     "YouBot": "blocked",
@@ -211,20 +211,22 @@
         "/"
       ],
       "allow": [
-        "/nativeadv/"
+        "/nativeadv/",
+        "/offerte-recensioni/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 2
     },
     "Claude-Web": {
       "disallow": [
         "/"
       ],
       "allow": [
-        "/nativeadv/"
+        "/nativeadv/",
+        "/offerte-recensioni/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 2
     },
     "ClaudeBot": {
       "disallow": [
@@ -279,28 +281,33 @@
         "/"
       ],
       "allow": [
-        "/nativeadv/"
+        "/nativeadv/",
+        "/offerte-recensioni/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 2
     },
     "Perplexity-User": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/nativeadv/",
+        "/offerte-recensioni/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 2
     },
     "PerplexityBot": {
       "disallow": [
         "/"
       ],
       "allow": [
-        "/nativeadv/"
+        "/nativeadv/",
+        "/offerte-recensioni/"
       ],
       "total": 1,
-      "total_allow": 1
+      "total_allow": 2
     },
     "Timpibot": {
       "disallow": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "welt.de",
   "category": "other",
   "robots_url": "https://welt.de/robots.txt",
@@ -91,7 +91,6 @@
         "/*?noredirect=true&config=standalone",
         "/*?config=standalone",
         "/*?wtmc=XING",
-        "/*?config=articleidfromurl",
         "/*?print=yes",
         "/*?tabPane",
         "/video/embeded/",
@@ -99,7 +98,7 @@
         "/assets/public/fonts/"
       ],
       "allow": [],
-      "total": 44,
+      "total": 43,
       "total_allow": 0
     },
     "Amazonbot": {

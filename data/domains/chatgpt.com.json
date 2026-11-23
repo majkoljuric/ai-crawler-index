@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-16T14:32:58+00:00",
+  "checked_at": "2026-11-23T17:09:21+00:00",
   "domain": "chatgpt.com",
   "category": "software",
   "robots_url": "https://chatgpt.com/robots.txt",
@@ -116,6 +116,8 @@
         "/*/learn",
         "/business",
         "/*/business",
+        "/business-hub",
+        "/business-hub/",
         "/*/business-hub",
         "/pricing",
         "/*/pricing",
@@ -233,7 +235,7 @@
         "/zh-HK/$"
       ],
       "total": 6,
-      "total_allow": 178
+      "total_allow": 180
     },
     "Bytespider": {
       "disallow": [
