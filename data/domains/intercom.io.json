@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "intercom.io",
   "category": "other",
   "robots_url": "https://intercom.io/robots.txt",
@@ -44,10 +44,11 @@
         "/beta/*",
         "/roi/*",
         "/6sense-personalisation",
+        "/legal/publisher-qa",
         "/p13n-copies/*"
       ],
       "allow": [],
-      "total": 8,
+      "total": 9,
       "total_allow": 0
     }
   }

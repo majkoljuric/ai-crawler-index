@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "google.com",
   "category": "software",
   "robots_url": "https://google.com/robots.txt",
@@ -136,7 +136,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -145,7 +147,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -290,7 +291,7 @@
         "/maps/reserve/partners",
         "/localservices/coupon/"
       ],
-      "total": 170,
+      "total": 171,
       "total_allow": 65
     },
     "Amazonbot": {
@@ -376,7 +377,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -385,7 +388,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -480,7 +482,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "Applebot-Extended": {
@@ -566,7 +568,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -575,7 +579,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -670,7 +673,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "Bytespider": {
@@ -756,7 +759,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -765,7 +770,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -860,7 +864,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "CCBot": {
@@ -946,7 +950,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -955,7 +961,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -1050,7 +1055,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "ClaudeBot": {
@@ -1136,7 +1141,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -1145,7 +1152,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -1240,7 +1246,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "Diffbot": {
@@ -1326,7 +1332,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -1335,7 +1343,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -1430,7 +1437,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "GPTBot": {
@@ -1516,7 +1523,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -1525,7 +1534,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -1620,7 +1628,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "Google-Extended": {
@@ -1709,7 +1717,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -1718,7 +1728,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -1863,7 +1872,7 @@
         "/maps/reserve/partners",
         "/localservices/coupon/"
       ],
-      "total": 170,
+      "total": 171,
       "total_allow": 65
     },
     "ImagesiftBot": {
@@ -1949,7 +1958,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -1958,7 +1969,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -2053,7 +2063,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "Timpibot": {
@@ -2139,7 +2149,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -2148,7 +2160,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -2243,7 +2254,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     },
     "cohere-training-data-crawler": {
@@ -2329,7 +2340,9 @@
         "/urchin_test/",
         "/movies?",
         "/wapsearch?",
-        "/reviews/search?",
+        "/reviews",
+        "/a/reviews",
+        "/bookmarks",
         "/cbk",
         "/profiles/me",
         "/s2/profiles/me",
@@ -2338,7 +2351,6 @@
         "/aclk",
         "/tbproxy/",
         "/support/forum/search?",
-        "/reviews/polls/",
         "/hosted/images/",
         "/accounts/ClientLogin",
         "/accounts/ClientAuth",
@@ -2433,7 +2445,7 @@
         "/shopping?udm=shop$",
         "/localservices/coupon/"
       ],
-      "total": 154,
+      "total": 155,
       "total_allow": 28
     }
   }

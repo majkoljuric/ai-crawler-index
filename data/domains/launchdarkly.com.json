@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "launchdarkly.com",
   "category": "other",
   "robots_url": "https://launchdarkly.com/robots.txt",
@@ -45,12 +45,13 @@
         "/404/",
         "/404.html",
         "/template/*",
-        "/pa/"
+        "/pa/",
+        "/hp-abc-test/"
       ],
       "allow": [
         "/"
       ],
-      "total": 9,
+      "total": 10,
       "total_allow": 1
     }
   }

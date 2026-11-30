@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "agoda.com",
   "category": "travel",
   "robots_url": "https://agoda.com/robots.txt",
@@ -37,6 +37,10 @@
   "rules": {
     "*": {
       "disallow": [
+        "/accom/property",
+        "/accom/property$",
+        "/*/accom/property",
+        "/*/accom/property$",
         "/*/hotel/all/",
         "/account/",
         "/*/account/",
@@ -82,7 +86,7 @@
         "/place/*/",
         "/*-*/place/*/"
       ],
-      "total": 38,
+      "total": 42,
       "total_allow": 4
     }
   }

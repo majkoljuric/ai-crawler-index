@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "cursor.sh",
   "category": "other",
   "robots_url": "https://cursor.sh/robots.txt",
@@ -49,6 +49,8 @@
         "/team/accept-invite",
         "/*/team/accept-invite",
         "/team/free-trial",
+        "/team/signed-contract",
+        "/*/team/signed-contract",
         "/team/new-team",
         "/*/team/new-team",
         "/failure",
@@ -80,7 +82,7 @@
         "/*/marketplace",
         "/cn/docs/bdk"
       ],
-      "total": 36,
+      "total": 38,
       "total_allow": 4
     }
   }

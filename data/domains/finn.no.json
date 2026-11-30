@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "finn.no",
   "category": "software",
   "robots_url": "https://finn.no/robots.txt",
@@ -218,9 +218,9 @@
     },
     "Amazonbot": {
       "disallow": [
-        "/realestate/",
         "/job/",
-        "/mobility/"
+        "/mobility/",
+        "/realestate/"
       ],
       "allow": [],
       "total": 3,
@@ -228,32 +228,29 @@
     },
     "Applebot-Extended": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
       "allow": [],
-      "total": 3,
+      "total": 2,
       "total_allow": 0
     },
     "Bytespider": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
       "allow": [],
-      "total": 3,
+      "total": 2,
       "total_allow": 0
     },
     "CCBot": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
       "allow": [],
-      "total": 3,
+      "total": 2,
       "total_allow": 0
     },
     "ChatGPT-User": {
@@ -271,12 +268,11 @@
     },
     "ClaudeBot": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
       "allow": [],
-      "total": 3,
+      "total": 2,
       "total_allow": 0
     },
     "Diffbot": {
@@ -302,13 +298,14 @@
     },
     "Google-Extended": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
-      "allow": [],
-      "total": 3,
-      "total_allow": 0
+      "allow": [
+        "/realestate/"
+      ],
+      "total": 2,
+      "total_allow": 1
     },
     "OAI-SearchBot": {
       "disallow": [
@@ -333,12 +330,11 @@
     },
     "anthropic-ai": {
       "disallow": [
-        "/realestate/",
         "/job/",
         "/mobility/"
       ],
       "allow": [],
-      "total": 3,
+      "total": 2,
       "total_allow": 0
     },
     "cohere-training-data-crawler": {

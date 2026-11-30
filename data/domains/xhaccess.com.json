@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-23T17:09:21+00:00",
+  "checked_at": "2026-11-30T18:06:34+00:00",
   "domain": "xhaccess.com",
   "category": "other",
   "robots_url": "https://xhaccess.com/robots.txt",
@@ -43,7 +43,9 @@
         "/users/*/friends",
         "/users/*/favorites",
         "/users/profiles/",
-        "/playlists/",
+        "/playlists",
+        "/gay/playlists",
+        "/shemale/playlists",
         "/posts/",
         "/embed/",
         "/stories/*/print",
@@ -518,7 +520,7 @@
         "*/search/*?sort=best&page=9$",
         "*/search/*?sort=best&page=10$"
       ],
-      "total": 447,
+      "total": 449,
       "total_allow": 31
     }
   }
