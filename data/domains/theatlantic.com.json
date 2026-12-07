@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "theatlantic.com",
   "category": "news",
   "robots_url": "https://theatlantic.com/robots.txt",
@@ -61,11 +61,9 @@
         "/video/iframe/",
         "/zephr/"
       ],
-      "allow": [
-        "/"
-      ],
+      "allow": [],
       "total": 4,
-      "total_allow": 1
+      "total_allow": 0
     },
     "Applebot-Extended": {
       "disallow": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "ivi.ru",
   "category": "other",
   "robots_url": "https://ivi.ru/robots.txt",
@@ -148,7 +148,8 @@
         "/watch/ogon-rannij-dostup/*",
         "/watch/vsyo-v-tvoih-rukah-rannij-dostup/*",
         "/watch/skoraya-pomosch-2018-rannij-dostup/*",
-        "/watch/zheltuga-2026/*"
+        "/watch/zheltuga-2026/*",
+        "/watch/hozyain-rannij-dostup/*"
       ],
       "allow": [
         "/css/",
@@ -156,7 +157,7 @@
         "/scripts/",
         "/player/trailer*"
       ],
-      "total": 112,
+      "total": 113,
       "total_allow": 4
     }
   }

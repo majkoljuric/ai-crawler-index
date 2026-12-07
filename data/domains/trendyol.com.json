@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "trendyol.com",
   "category": "other",
   "robots_url": "https://trendyol.com/robots.txt",
@@ -173,8 +173,6 @@
         "/hesabim",
         "/Hesabim",
         "/kredi",
-        "/koleksiyonlar/koleksiyonlarim",
-        "/koleksiyonlar/takip-ettiklerim",
         "/login",
         "/Login",
         "/magaza/profil",
@@ -207,6 +205,9 @@
         "/*?subPathStrategy=*",
         "*/*-x-b*-a*-v*",
         "*/sr/*-x-b*-c*-a*-v*",
+        "/koleksiyonlar/",
+        "/koleksiyonlar$",
+        "/koleksiyonlar?",
         "/*/generic-brand*",
         "/*/genel-markalar*",
         "/cs/*pi=*",
@@ -659,7 +660,7 @@
         "/rs/*-x-b*-r*-c*",
         "/rs/*gads=true"
       ],
-      "total": 567,
+      "total": 568,
       "total_allow": 52
     }
   }

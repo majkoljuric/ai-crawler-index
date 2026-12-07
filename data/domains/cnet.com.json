@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "cnet.com",
   "category": "tech-news",
   "robots_url": "https://cnet.com/robots.txt",
@@ -167,9 +167,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -338,7 +340,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "Bytespider": {
       "disallow": [
@@ -394,9 +396,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -565,7 +569,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "CCBot": {
       "disallow": [
@@ -621,9 +625,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -792,7 +798,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "ChatGPT-User": {
       "disallow": [
@@ -848,9 +854,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -1019,7 +1027,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "Claude-Web": {
       "disallow": [
@@ -1075,9 +1083,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -1246,7 +1256,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "ClaudeBot": {
       "disallow": [
@@ -1302,9 +1312,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -1473,7 +1485,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "Diffbot": {
       "disallow": [
@@ -1529,9 +1541,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -1700,7 +1714,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "DuckAssistBot": {
       "disallow": [
@@ -1756,9 +1770,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -1927,7 +1943,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "GPTBot": {
       "disallow": [
@@ -1983,9 +1999,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -2154,7 +2172,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "OAI-SearchBot": {
       "disallow": [
@@ -2210,9 +2228,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -2381,7 +2401,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "Omgilibot": {
       "disallow": [
@@ -2445,9 +2465,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -2616,7 +2638,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "PerplexityBot": {
       "disallow": [
@@ -2672,9 +2694,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -2843,7 +2867,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "Timpibot": {
       "disallow": [
@@ -2899,9 +2923,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -3070,7 +3096,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "YouBot": {
       "disallow": [
@@ -3126,9 +3152,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -3297,7 +3325,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "anthropic-ai": {
       "disallow": [
@@ -3353,9 +3381,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -3524,7 +3554,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "cohere-ai": {
       "disallow": [
@@ -3580,9 +3610,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -3751,7 +3783,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "cohere-training-data-crawler": {
       "disallow": [
@@ -3807,9 +3839,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -3978,7 +4012,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "meta-externalagent": {
       "disallow": [
@@ -4034,9 +4068,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -4205,7 +4241,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     },
     "meta-externalfetcher": {
       "disallow": [
@@ -4261,9 +4297,11 @@
         "/paid-content/how-h-r-blocks-experts-can-help-you-avoid-common-filing-mistakes/",
         "/paid-content/how-samsungs-galaxy-ai-boosts-gaming-performance/",
         "/paid-content/how-sling-is-disrupting-the-old-live-tv-streaming-model/",
+        "/paid-content/how-t-mix-lets-you-choose-whats-included-in-your-t-mobile-plan/",
         "/paid-content/how-to-build-a-solo-video-setup-with-dji-the-camera-stabilizer-and-mic-you-actually-need/",
         "/paid-content/how-to-choose-a-reliable-home-internet-provider-in-2026/",
         "/paid-content/how-to-choose-the-right-dell-ai-laptop-for-your-workflow/",
+        "/paid-content/how-to-choose-which-line-gets-the-new-phone-on-t-mix-loaded-t-mix-more-and-t-mix-standard-plans/",
         "/paid-content/how-to-get-fast-reliable-fiber-internet-at-a-predictable-transparent-price/",
         "/paid-content/how-to-get-your-backyard-ready-for-summer-with-lights-and-sound/",
         "/paid-content/how-to-make-a-resume-in-2026-using-adobe-acrobat/",
@@ -4432,7 +4470,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 218
+      "total_allow": 220
     }
   }
 }

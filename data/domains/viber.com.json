@@ -1,51 +1,12 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "viber.com",
   "category": "other",
   "robots_url": "https://viber.com/robots.txt",
-  "http_status": 200,
+  "http_status": 202,
   "fetch_error": null,
-  "bots": {
-    "GPTBot": "partial",
-    "ChatGPT-User": "partial",
-    "OAI-SearchBot": "partial",
-    "ClaudeBot": "partial",
-    "Claude-Web": "partial",
-    "anthropic-ai": "partial",
-    "Google-Extended": "partial",
-    "GoogleOther": "partial",
-    "Applebot-Extended": "partial",
-    "CCBot": "partial",
-    "Bytespider": "partial",
-    "PerplexityBot": "partial",
-    "Perplexity-User": "partial",
-    "cohere-ai": "partial",
-    "cohere-training-data-crawler": "partial",
-    "Diffbot": "partial",
-    "Omgilibot": "partial",
-    "Amazonbot": "partial",
-    "meta-externalagent": "partial",
-    "meta-externalfetcher": "partial",
-    "Timpibot": "partial",
-    "YouBot": "partial",
-    "ImagesiftBot": "partial",
-    "Ai2Bot": "partial",
-    "DuckAssistBot": "partial"
-  },
+  "bots": {},
   "named": [],
-  "rules": {
-    "*": {
-      "disallow": [
-        "/wp/wp-admin/",
-        "/en/terms/viber-dating-terms-and-conditions",
-        "/en/terms/viber-dating-community-guidelines"
-      ],
-      "allow": [
-        "/wp/wp-admin/admin-ajax.php"
-      ],
-      "total": 3,
-      "total_allow": 1
-    }
-  }
+  "rules": {}
 }

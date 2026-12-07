@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "avito.ru",
   "category": "other",
   "robots_url": "https://avito.ru/robots.txt",
@@ -166,7 +166,16 @@
         "/avcalls-window",
         "/booking/",
         "/promotions/",
-        "/catalog/*/compare-equipment"
+        "/catalog/*/compare-equipment",
+        "/items/add/",
+        "/cpxpromo/",
+        "/cpxpromo$",
+        "/str/order/",
+        "/str/violations/",
+        "/wallet/topup/",
+        "/wallet/payment/",
+        "/payout/",
+        "/*/editPro/"
       ],
       "allow": [
         "/pets/lost-and-found$",
@@ -183,7 +192,7 @@
         "/autoteka-report-example$",
         "/autoteka-report-by-identifier"
       ],
-      "total": 130,
+      "total": 139,
       "total_allow": 13
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "netflix.com",
   "category": "media",
   "robots_url": "https://netflix.com/robots.txt",
@@ -68,7 +68,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -188,7 +187,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     },
     "ClaudeBot": {
@@ -209,7 +208,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -329,7 +327,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     },
     "GPTBot": {
@@ -350,7 +348,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -470,7 +467,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     },
     "Google-Extended": {
@@ -491,7 +488,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -611,7 +607,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     },
     "OAI-SearchBot": {
@@ -632,7 +628,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -752,7 +747,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     },
     "PerplexityBot": {
@@ -773,7 +768,6 @@
         "/imagelibrary",
         "/learnmorelayer",
         "/learnmorelayertv",
-        "/login",
         "/loginhelp",
         "/loginhelp/lookup",
         "/loginhelpsucess",
@@ -893,7 +887,7 @@
         "/",
         "/browse/genre/*"
       ],
-      "total": 131,
+      "total": 130,
       "total_allow": 2
     }
   }

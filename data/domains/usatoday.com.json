@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "usatoday.com",
   "category": "news",
   "robots_url": "https://usatoday.com/robots.txt",
@@ -19,7 +19,7 @@
     "CCBot": "blocked",
     "Bytespider": "blocked",
     "PerplexityBot": "partial",
-    "Perplexity-User": "blocked",
+    "Perplexity-User": "partial",
     "cohere-ai": "blocked",
     "cohere-training-data-crawler": "blocked",
     "Diffbot": "blocked",
@@ -92,17 +92,22 @@
       "allow": [
         "/branded-story/",
         "/contributor-content/",
-        "/story/branded-story/",
-        "/story/special/contributor-content/",
+        "/interactives/sponsor-story/",
         "/money/money-management/",
         "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
         "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/",
         "/story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/",
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
       "total": 1,
-      "total_allow": 10
+      "total_allow": 15
     },
     "Claude-Web": {
       "disallow": [
@@ -143,17 +148,22 @@
       "allow": [
         "/branded-story/",
         "/contributor-content/",
-        "/story/branded-story/",
-        "/story/special/contributor-content/",
+        "/interactives/sponsor-story/",
         "/money/money-management/",
         "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
         "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/",
         "/story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/",
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
       "total": 1,
-      "total_allow": 10
+      "total_allow": 15
     },
     "Google-Extended": {
       "disallow": [
@@ -162,17 +172,22 @@
       "allow": [
         "/branded-story/",
         "/contributor-content/",
-        "/story/branded-story/",
-        "/story/special/contributor-content/",
+        "/interactives/sponsor-story/",
         "/money/money-management/",
         "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
         "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/",
         "/story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/",
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
       "total": 1,
-      "total_allow": 10
+      "total_allow": 15
     },
     "GoogleOther": {
       "disallow": [
@@ -197,25 +212,43 @@
       "allow": [
         "/branded-story/",
         "/contributor-content/",
-        "/story/branded-story/",
-        "/story/special/contributor-content/",
+        "/interactives/sponsor-story/",
         "/money/money-management/",
         "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
         "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/",
         "/story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/",
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
       "total": 1,
-      "total_allow": 10
+      "total_allow": 15
     },
     "Perplexity-User": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/branded-story/",
+        "/contributor-content/",
+        "/interactives/sponsor-story/",
+        "/money/money-management/",
+        "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
+        "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 12
     },
     "PerplexityBot": {
       "disallow": [
@@ -224,17 +257,22 @@
       "allow": [
         "/branded-story/",
         "/contributor-content/",
-        "/story/branded-story/",
-        "/story/special/contributor-content/",
+        "/interactives/sponsor-story/",
         "/money/money-management/",
         "/shopping/",
+        "/sponsor-story/",
+        "/story/branded-story/",
+        "/story/money-management/",
+        "/story/money/money-management/",
         "/story/shopping/",
+        "/story/special/contributor-content/",
+        "/story/sponsor-story/",
         "/story/sponsor-story/real-estate-ausa/2026/04/16/sell-your-home-for-top-dollar-by-beating-back-to-school-deadlines/89482853007/",
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
       "total": 1,
-      "total_allow": 10
+      "total_allow": 15
     },
     "Timpibot": {
       "disallow": [

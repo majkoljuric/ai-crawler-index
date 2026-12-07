@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-30T18:06:34+00:00",
+  "checked_at": "2026-12-07T18:13:37+00:00",
   "domain": "dell.com",
   "category": "software",
   "robots_url": "https://dell.com/robots.txt",
@@ -71,6 +71,8 @@
         "*/apd/*/quickview$",
         "*pr_rd_page=*",
         "*bvstate=",
+        "/support/community/de/",
+        "/support/community/",
         "/support/kbdoc/*/000287599",
         "/support/ips/",
         "/support/*/ru/ru/",
@@ -452,7 +454,6 @@
         "/community/en/users/64c1061fe454291792ef4814"
       ],
       "allow": [
-        "/en-gb/blog/",
         "*/home/*/product-support/servicetag/*/configuration*",
         "/cs-cz/lp$",
         "/cs-cz/lp/contact-us",
@@ -942,6 +943,7 @@
         "/en-in*/lp/",
         "/pl-pl*/lp/",
         "/en-uk/dt/",
+        "/en-gb/dt/",
         "/en-au/dt/",
         "/en-ca/dt/",
         "/en-hk/dt/",
@@ -972,6 +974,7 @@
         "/zh-hk/dt/",
         "/zh-tw/dt/",
         "/ko-kr/dt/",
+        "*/lp/dt/",
         "/en-uk/blog/",
         "/en-au/blog/",
         "/en-ca/blog/",
@@ -1004,8 +1007,8 @@
         "/zh-tw/blog/",
         "/ko-kr/blog/"
       ],
-      "total": 411,
-      "total_allow": 551
+      "total": 413,
+      "total_allow": 552
     },
     "Bytespider": {
       "disallow": [
