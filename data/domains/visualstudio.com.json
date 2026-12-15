@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "visualstudio.com",
   "category": "other",
   "robots_url": "https://visualstudio.com/robots.txt",
@@ -37,17 +37,13 @@
   "rules": {
     "*": {
       "disallow": [
-        "/out/",
-        "/search/",
-        "/*/search/",
-        "/downloads/?q=*",
-        "/*/downloads/?q=*",
-        "/Downloads/?q=*",
-        "/*/Downloads/?q=*"
+        "/wp-admin/"
       ],
-      "allow": [],
-      "total": 7,
-      "total_allow": 0
+      "allow": [
+        "/wp-admin/admin-ajax.php"
+      ],
+      "total": 1,
+      "total_allow": 1
     }
   }
 }

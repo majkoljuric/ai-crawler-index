@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "amplitude.com",
   "category": "other",
   "robots_url": "https://amplitude.com/robots.txt",
@@ -52,32 +52,41 @@
   "rules": {
     "*": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Amazonbot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Applebot-Extended": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Bytespider": {
@@ -90,102 +99,132 @@
     },
     "CCBot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "ChatGPT-User": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "ClaudeBot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "GPTBot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Google-Extended": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "OAI-SearchBot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "Perplexity-User": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "PerplexityBot": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "anthropic-ai": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     },
     "cohere-ai": {
       "disallow": [
+        "/docs/api/search",
+        "/docs/api/revalidate",
+        "/docs/api/mcp",
         "/*sanity_test*"
       ],
       "allow": [
         "/"
       ],
-      "total": 1,
+      "total": 4,
       "total_allow": 1
     }
   }

@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "aliexpress.com",
   "category": "ecommerce",
   "robots_url": "https://aliexpress.com/robots.txt",
   "http_status": 200,
   "fetch_error": null,
   "bots": {
-    "GPTBot": "blocked",
+    "GPTBot": "partial",
     "ChatGPT-User": "partial",
     "OAI-SearchBot": "partial",
-    "ClaudeBot": "blocked",
+    "ClaudeBot": "partial",
     "Claude-Web": "partial",
     "anthropic-ai": "partial",
-    "Google-Extended": "blocked",
+    "Google-Extended": "partial",
     "GoogleOther": "partial",
     "Applebot-Extended": "partial",
-    "CCBot": "blocked",
+    "CCBot": "partial",
     "Bytespider": "blocked",
     "PerplexityBot": "partial",
     "Perplexity-User": "partial",
@@ -34,10 +34,6 @@
     "DuckAssistBot": "partial"
   },
   "named": [
-    "GPTBot",
-    "ClaudeBot",
-    "Google-Extended",
-    "CCBot",
     "Bytespider",
     "Amazonbot"
   ],
@@ -98,38 +94,6 @@
       "total_allow": 0
     },
     "Bytespider": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "CCBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "ClaudeBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "GPTBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "Google-Extended": {
       "disallow": [
         "/"
       ],

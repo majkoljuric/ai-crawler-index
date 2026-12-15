@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "redhat.com",
   "category": "other",
   "robots_url": "https://redhat.com/robots.txt",
@@ -48,12 +48,12 @@
         "/modules/README.txt",
         "/sites/README.txt",
         "/themes/README.txt",
-        "/web.config",
         "/admin/",
         "/comment/reply/",
         "/filter/tips",
         "/node/add/",
         "/search/",
+        "/search?",
         "/user/register",
         "/user/password",
         "/user/login",
@@ -65,6 +65,7 @@
         "/index.php/filter/tips",
         "/index.php/node/add/",
         "/index.php/search/",
+        "/index.php/search?",
         "/index.php/user/password",
         "/index.php/user/register",
         "/index.php/user/login",
@@ -102,23 +103,27 @@
         "/core/*.css?",
         "/core/*.js$",
         "/core/*.js?",
+        "/core/*.avif",
         "/core/*.gif",
         "/core/*.jpg",
         "/core/*.jpeg",
         "/core/*.png",
         "/core/*.svg",
+        "/core/*.webp",
         "/profiles/*.css$",
         "/profiles/*.css?",
         "/profiles/*.js$",
         "/profiles/*.js?",
+        "/profiles/*.avif",
         "/profiles/*.gif",
         "/profiles/*.jpg",
         "/profiles/*.jpeg",
         "/profiles/*.png",
-        "/profiles/*.svg"
+        "/profiles/*.svg",
+        "/profiles/*.webp"
       ],
-      "total": 59,
-      "total_allow": 18
+      "total": 60,
+      "total_allow": 22
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "change.org",
   "category": "nonprofit",
   "robots_url": "https://change.org/robots.txt",
@@ -84,6 +84,8 @@
         "/ambassadors/*?*",
         "/decision-maker/*$",
         "/decision-maker/*?*",
+        "/facebook_share_redirect$",
+        "/facebook_share_redirect?*",
         "/login_or_join$",
         "/login_or_join?*",
         "/member$",
@@ -98,6 +100,8 @@
         "/member/thank_you$",
         "/member/thank_you?*",
         "/member?*",
+        "/nextdoor_share_redirect$",
+        "/nextdoor_share_redirect?*",
         "/nonprofit/claim/*$",
         "/nonprofit/claim/*?*",
         "/p/*/actions$",
@@ -138,8 +142,6 @@
         "/p/*/promote?*",
         "/p/*/promoters$",
         "/p/*/promoters?*",
-        "/p/*/psf/featured-petition$",
-        "/p/*/psf/featured-petition?*",
         "/p/*/psf/membership$",
         "/p/*/psf/membership-ask$",
         "/p/*/psf/membership-ask?*",
@@ -186,6 +188,8 @@
         "/social/*/angles$",
         "/social/*/angles?*",
         "/social/*?*",
+        "/twitter_share_redirect$",
+        "/twitter_share_redirect?*",
         "/u/*$",
         "/u/*?*",
         "/unsubscribe$",
@@ -193,10 +197,12 @@
         "/verify_new_user$",
         "/verify_new_user?*",
         "/verify_your_email$",
-        "/verify_your_email?*"
+        "/verify_your_email?*",
+        "/whatsapp_share_redirect$",
+        "/whatsapp_share_redirect?*"
       ],
       "allow": [],
-      "total": 157,
+      "total": 163,
       "total_allow": 0
     }
   }

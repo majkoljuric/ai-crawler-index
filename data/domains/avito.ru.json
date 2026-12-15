@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "avito.ru",
   "category": "other",
   "robots_url": "https://avito.ru/robots.txt",
@@ -69,6 +69,7 @@
         "/items/next",
         "/items/do",
         "/items/stat",
+        "/items/search",
         "/restore",
         "/account/",
         "/packages/",
@@ -175,7 +176,30 @@
         "/wallet/topup/",
         "/wallet/payment/",
         "/payout/",
-        "/*/editPro/"
+        "/*/editPro/",
+        "/autoteka-report/",
+        "/autoteka-report-readiness/",
+        "/autoteka-order/",
+        "/autoteka-order$",
+        "/autoteka-order?",
+        "/autoteka-order-status/",
+        "/*/booking$",
+        "/*/booking?",
+        "/*/booking/",
+        "/freemium/",
+        "/sellervation/",
+        "/service/booking/",
+        "/realty-ownership-verification/",
+        "/auction/profile/lot/",
+        "/auction/result/",
+        "/employees/",
+        "/trx-promo/",
+        "/draft/",
+        "/str/moderation/",
+        "/webview/",
+        "/hotel/book/",
+        "/lf/",
+        "*/category*/otzyvy*"
       ],
       "allow": [
         "/pets/lost-and-found$",
@@ -192,7 +216,7 @@
         "/autoteka-report-example$",
         "/autoteka-report-by-identifier"
       ],
-      "total": 139,
+      "total": 163,
       "total_allow": 13
     }
   }

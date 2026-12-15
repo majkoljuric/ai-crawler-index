@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "usatoday.com",
   "category": "news",
   "robots_url": "https://usatoday.com/robots.txt",
@@ -87,7 +87,22 @@
     },
     "ChatGPT-User": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -106,7 +121,7 @@
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 15
     },
     "Claude-Web": {
@@ -143,7 +158,22 @@
     },
     "GPTBot": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -162,12 +192,27 @@
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 15
     },
     "Google-Extended": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -186,7 +231,7 @@
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 15
     },
     "GoogleOther": {
@@ -207,7 +252,22 @@
     },
     "OAI-SearchBot": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -226,12 +286,27 @@
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 15
     },
     "Perplexity-User": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -247,12 +322,27 @@
         "/story/special/contributor-content/",
         "/story/sponsor-story/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 12
     },
     "PerplexityBot": {
       "disallow": [
-        "/"
+        "/",
+        "/interactives/sponsor-story/astrazeneca/what-a-former-teacher-learned-from-liver-cancer/",
+        "/interactives/sponsor-story/boehringer-ingelheim/",
+        "/interactives/sponsor-story/eli-lilly-and-company/",
+        "/interactives/sponsor-story/incyte/moving-forward-with-a-rare-blood-cancer/",
+        "/interactives/sponsor-story/siemens/",
+        "/story/sponsor-story/astrazeneca-immunotherapy/",
+        "/story/sponsor-story/bayer-2026/",
+        "/story/sponsor-story/boehringer-ingelheim/",
+        "/story/sponsor-story/content/",
+        "/story/sponsor-story/eli-lilly-and-company/",
+        "/story/sponsor-story/eli-lilly-video/",
+        "/story/sponsor-story/ipsen/",
+        "/story/sponsor-story/legend-biotech/",
+        "/story/sponsor-story/pfizer-covid19/",
+        "/story/sponsor-story/pfizer-oncology/"
       ],
       "allow": [
         "/branded-story/",
@@ -271,7 +361,7 @@
         "/story/sponsor-story/real-estate-ausa/2026/08/21/buy-now-or-wait-until-fall-tips-for-homebuyers-in-2026/91389661007/",
         "/story/sponsor-story/address-usa/2026/08/21/should-sellers-accept-the-first-offer-what-to-consider-beyond-price/91390104007/"
       ],
-      "total": 1,
+      "total": 16,
       "total_allow": 15
     },
     "Timpibot": {

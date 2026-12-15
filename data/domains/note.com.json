@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "note.com",
   "category": "software",
   "robots_url": "https://note.com/robots.txt",
@@ -43,7 +43,8 @@
         "/api/*",
         "/pdf/*",
         "/wrap_up/*",
-        "/search",
+        "/search$",
+        "/search?*",
         "/login?*",
         "/signup?*",
         "/m/*/archive",
@@ -60,7 +61,7 @@
         "/*/terms/specified"
       ],
       "allow": [],
-      "total": 21,
+      "total": 22,
       "total_allow": 0
     }
   }

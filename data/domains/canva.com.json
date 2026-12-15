@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "canva.com",
   "category": "software",
   "robots_url": "https://canva.com/robots.txt",
@@ -268,10 +268,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "Bytespider": {
       "disallow": [
@@ -376,10 +378,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "Claude-Web": {
       "disallow": [
@@ -476,10 +480,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "ClaudeBot": {
       "disallow": [
@@ -576,10 +582,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "Diffbot": {
       "disallow": [
@@ -684,10 +692,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "ImagesiftBot": {
       "disallow": [
@@ -816,10 +826,12 @@
         "/*/design-school/",
         "/ai-connector/",
         "/*/ai-connector/",
-        "/developers/"
+        "/developers/",
+        "/canva-cora/",
+        "/*/canva-cora/"
       ],
       "total": 1,
-      "total_allow": 91
+      "total_allow": 93
     },
     "meta-externalagent": {
       "disallow": [

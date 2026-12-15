@@ -1,12 +1,49 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "viber.com",
   "category": "other",
   "robots_url": "https://viber.com/robots.txt",
-  "http_status": 202,
+  "http_status": 200,
   "fetch_error": null,
-  "bots": {},
+  "bots": {
+    "GPTBot": "partial",
+    "ChatGPT-User": "partial",
+    "OAI-SearchBot": "partial",
+    "ClaudeBot": "partial",
+    "Claude-Web": "partial",
+    "anthropic-ai": "partial",
+    "Google-Extended": "partial",
+    "GoogleOther": "partial",
+    "Applebot-Extended": "partial",
+    "CCBot": "partial",
+    "Bytespider": "partial",
+    "PerplexityBot": "partial",
+    "Perplexity-User": "partial",
+    "cohere-ai": "partial",
+    "cohere-training-data-crawler": "partial",
+    "Diffbot": "partial",
+    "Omgilibot": "partial",
+    "Amazonbot": "partial",
+    "meta-externalagent": "partial",
+    "meta-externalfetcher": "partial",
+    "Timpibot": "partial",
+    "YouBot": "partial",
+    "ImagesiftBot": "partial",
+    "Ai2Bot": "partial",
+    "DuckAssistBot": "partial"
+  },
   "named": [],
-  "rules": {}
+  "rules": {
+    "*": {
+      "disallow": [
+        "/wp/wp-admin/"
+      ],
+      "allow": [
+        "/wp/wp-admin/admin-ajax.php"
+      ],
+      "total": 1,
+      "total_allow": 1
+    }
+  }
 }

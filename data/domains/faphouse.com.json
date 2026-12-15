@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "faphouse.com",
   "category": "other",
   "robots_url": "https://faphouse.com/robots.txt",
@@ -93,6 +93,7 @@
         "*/pornstars/*/store/*",
         "*/models/*/store/*",
         "*/studios/*/store/*",
+        "*/c/*/best?period=",
         "*/search/*&page=",
         "*/search/shorts?q=",
         "*/models/*?page=",
@@ -201,7 +202,7 @@
         "*/studios/*&page=5$",
         "*/studios/*&page=5&*"
       ],
-      "total": 91,
+      "total": 92,
       "total_allow": 70
     }
   }

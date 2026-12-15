@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "cnet.com",
   "category": "tech-news",
   "robots_url": "https://cnet.com/robots.txt",
@@ -141,7 +141,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -277,7 +280,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -297,6 +302,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -328,6 +334,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -340,7 +347,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "Bytespider": {
       "disallow": [
@@ -370,7 +377,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -506,7 +516,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -526,6 +538,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -557,6 +570,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -569,7 +583,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "CCBot": {
       "disallow": [
@@ -599,7 +613,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -735,7 +752,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -755,6 +774,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -786,6 +806,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -798,7 +819,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "ChatGPT-User": {
       "disallow": [
@@ -828,7 +849,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -964,7 +988,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -984,6 +1010,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -1015,6 +1042,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -1027,7 +1055,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "Claude-Web": {
       "disallow": [
@@ -1057,7 +1085,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -1193,7 +1224,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -1213,6 +1246,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -1244,6 +1278,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -1256,7 +1291,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "ClaudeBot": {
       "disallow": [
@@ -1286,7 +1321,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -1422,7 +1460,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -1442,6 +1482,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -1473,6 +1514,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -1485,7 +1527,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "Diffbot": {
       "disallow": [
@@ -1515,7 +1557,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -1651,7 +1696,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -1671,6 +1718,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -1702,6 +1750,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -1714,7 +1763,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "DuckAssistBot": {
       "disallow": [
@@ -1744,7 +1793,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -1880,7 +1932,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -1900,6 +1954,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -1931,6 +1986,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -1943,7 +1999,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "GPTBot": {
       "disallow": [
@@ -1973,7 +2029,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -2109,7 +2168,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -2129,6 +2190,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -2160,6 +2222,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -2172,7 +2235,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "OAI-SearchBot": {
       "disallow": [
@@ -2202,7 +2265,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -2338,7 +2404,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -2358,6 +2426,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -2389,6 +2458,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -2401,7 +2471,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "Omgilibot": {
       "disallow": [
@@ -2439,7 +2509,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -2575,7 +2648,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -2595,6 +2670,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -2626,6 +2702,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -2638,7 +2715,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "PerplexityBot": {
       "disallow": [
@@ -2668,7 +2745,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -2804,7 +2884,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -2824,6 +2906,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -2855,6 +2938,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -2867,7 +2951,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "Timpibot": {
       "disallow": [
@@ -2897,7 +2981,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -3033,7 +3120,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -3053,6 +3142,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -3084,6 +3174,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -3096,7 +3187,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "YouBot": {
       "disallow": [
@@ -3126,7 +3217,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -3262,7 +3356,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -3282,6 +3378,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -3313,6 +3410,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -3325,7 +3423,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "anthropic-ai": {
       "disallow": [
@@ -3355,7 +3453,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -3491,7 +3592,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -3511,6 +3614,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -3542,6 +3646,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -3554,7 +3659,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "cohere-ai": {
       "disallow": [
@@ -3584,7 +3689,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -3720,7 +3828,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -3740,6 +3850,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -3771,6 +3882,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -3783,7 +3895,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "cohere-training-data-crawler": {
       "disallow": [
@@ -3813,7 +3925,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -3949,7 +4064,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -3969,6 +4086,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -4000,6 +4118,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -4012,7 +4131,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "meta-externalagent": {
       "disallow": [
@@ -4042,7 +4161,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -4178,7 +4300,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -4198,6 +4322,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -4229,6 +4354,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -4241,7 +4367,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     },
     "meta-externalfetcher": {
       "disallow": [
@@ -4271,7 +4397,10 @@
         "/paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/",
         "/paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/",
         "/paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/",
+        "/paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/",
         "/paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/",
+        "/paid-content/dell-ai-data-platform-how-ai-data-centers-store-training-data-files-and-object-storage-at-scale/",
+        "/paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/",
         "/paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/",
         "/paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/",
         "/paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/",
@@ -4407,7 +4536,9 @@
         "/paid-content/t-mobile-5g-home-internet-offers-a-solution-to-contracts-cords-and-hidden-fees/",
         "/paid-content/t-mobile-fiber-vs-cable-internet-why-ultra-fast-internet-is-worth-the-upgrade/",
         "/paid-content/tempos-fresh-chef-crafted-meals-make-your-meal-prep-smarter-and-tastier/",
+        "/paid-content/the-dell-ai-data-platform-explains-why-ai-is-only-as-good-as-the-data-behind-it/",
         "/paid-content/the-dell-xps-13-is-subtle-luxury-in-laptop-form/",
+        "/paid-content/the-dell-xps-14-is-built-for-long-battery-life-heres-why-its-a-great-holiday-pickup/",
         "/paid-content/the-dell-14-plus-is-a-copilot-pc-heres-what-that-actually-means/",
         "/paid-content/the-difference-between-fiber-to-the-home-and-fiber-powered-internet/",
         "/paid-content/the-nordictrack-commercial-2450-combines-big-speed-with-smart-adjustment-features/",
@@ -4427,6 +4558,7 @@
         "/paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/",
         "/paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/",
         "/paid-content/why-tax-filers-are-choosing-h-r-block-this-season/",
+        "/paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/",
         "/paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/",
         "/paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/",
         "/paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/",
@@ -4458,6 +4590,7 @@
         "/tech/services-and-software/proxies-web-scraping-ultimate-guide/",
         "/tech/services-and-software/qualified-tips-overtime-tax-deduction-rules/",
         "/tech/services-and-software/self-employment-tax-guide-1099-contractor/",
+        "/tech/services-and-software/vpn-troubleshooting-settings/",
         "/tech/services-and-software/w2-vs-1099-difference/",
         "/tech/services-and-software/what-is-vibe-coding-how-anyone-can-make-apps-with-the-help-of-ai/",
         "/tech/services-and-software/what-online-retailers-actually-do-with-your-data-after-you-check-out/",
@@ -4470,7 +4603,7 @@
         "/videos/tax-breaks-you-might-miss-in-2026-and-how-to-find-them/"
       ],
       "total": 1,
-      "total_allow": 220
+      "total_allow": 227
     }
   }
 }

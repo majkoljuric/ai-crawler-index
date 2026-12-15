@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "hostinger.com",
   "category": "software",
   "robots_url": "https://hostinger.com/robots.txt",
@@ -67,6 +67,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -271,7 +275,7 @@
       "allow": [
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 216,
+      "total": 220,
       "total_allow": 1
     },
     "CCBot": {
@@ -292,6 +296,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -430,7 +438,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "ChatGPT-User": {
@@ -451,6 +459,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -589,7 +601,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "ClaudeBot": {
@@ -610,6 +622,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -748,7 +764,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "DuckAssistBot": {
@@ -769,6 +785,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -907,7 +927,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "GPTBot": {
@@ -928,6 +948,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1066,7 +1090,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "Google-Extended": {
@@ -1087,6 +1111,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1225,7 +1253,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "OAI-SearchBot": {
@@ -1246,6 +1274,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1384,7 +1416,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "Perplexity-User": {
@@ -1405,6 +1437,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1543,7 +1579,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "PerplexityBot": {
@@ -1564,6 +1600,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1702,7 +1742,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     },
     "YouBot": {
@@ -1723,6 +1763,10 @@
         "*/_nuxt/*",
         "*/tag/*",
         "/cart-hosting/*",
+        "/cart?",
+        "/cart$",
+        "/*/cart?",
+        "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
         "/cake/",
@@ -1861,7 +1905,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 149,
+      "total": 153,
       "total_allow": 2
     }
   }

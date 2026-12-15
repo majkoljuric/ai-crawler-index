@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "zoho.com",
   "category": "other",
   "robots_url": "https://zoho.com/robots.txt",
@@ -46,6 +46,7 @@
         "/analytics-plus/",
         "/notfound.html",
         "/fbl/faq.html",
+        "/contactmanager/",
         "/fbl/howitworks.html",
         "/fbl/terms.html",
         "/fbl/home.html",
@@ -156,7 +157,7 @@
         "*/crm/lp/",
         "/.well-known/"
       ],
-      "total": 114,
+      "total": 115,
       "total_allow": 2
     }
   }

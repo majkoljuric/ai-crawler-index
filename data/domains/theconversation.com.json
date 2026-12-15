@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "theconversation.com",
   "category": "other",
   "robots_url": "https://theconversation.com/robots.txt",
@@ -8,8 +8,8 @@
   "fetch_error": null,
   "bots": {
     "GPTBot": "blocked",
-    "ChatGPT-User": "blocked",
-    "OAI-SearchBot": "blocked",
+    "ChatGPT-User": "partial",
+    "OAI-SearchBot": "partial",
     "ClaudeBot": "blocked",
     "Claude-Web": "blocked",
     "anthropic-ai": "blocked",
@@ -18,8 +18,8 @@
     "Applebot-Extended": "blocked",
     "CCBot": "blocked",
     "Bytespider": "blocked",
-    "PerplexityBot": "blocked",
-    "Perplexity-User": "blocked",
+    "PerplexityBot": "partial",
+    "Perplexity-User": "partial",
     "cohere-ai": "blocked",
     "cohere-training-data-crawler": "blocked",
     "Diffbot": "blocked",
@@ -31,12 +31,10 @@
     "YouBot": "blocked",
     "ImagesiftBot": "blocked",
     "Ai2Bot": "blocked",
-    "DuckAssistBot": "blocked"
+    "DuckAssistBot": "partial"
   },
   "named": [
     "GPTBot",
-    "ChatGPT-User",
-    "OAI-SearchBot",
     "ClaudeBot",
     "Claude-Web",
     "anthropic-ai",
@@ -45,8 +43,6 @@
     "Applebot-Extended",
     "CCBot",
     "Bytespider",
-    "PerplexityBot",
-    "Perplexity-User",
     "cohere-ai",
     "cohere-training-data-crawler",
     "Diffbot",
@@ -57,10 +53,29 @@
     "Timpibot",
     "YouBot",
     "ImagesiftBot",
-    "Ai2Bot",
-    "DuckAssistBot"
+    "Ai2Bot"
   ],
   "rules": {
+    "*": {
+      "disallow": [
+        "/metrics/",
+        "/auth/",
+        "/content/",
+        "/comments/*",
+        "/sign_in?",
+        "/sign_up?",
+        "/become-an-author?",
+        "/profiles/*/articles",
+        "/profiles/*/activities",
+        "/*/search?",
+        "/experts/search?",
+        "/experts/search/*",
+        "/pb/*"
+      ],
+      "allow": [],
+      "total": 13,
+      "total_allow": 0
+    },
     "Amazonbot": {
       "disallow": [
         "/"
@@ -93,14 +108,6 @@
       "total": 1,
       "total_allow": 0
     },
-    "ChatGPT-User": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
     "Claude-Web": {
       "disallow": [
         "/"
@@ -118,14 +125,6 @@
       "total_allow": 0
     },
     "Diffbot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "DuckAssistBot": {
       "disallow": [
         "/"
       ],
@@ -158,30 +157,6 @@
       "total_allow": 0
     },
     "ImagesiftBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "OAI-SearchBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "Perplexity-User": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "PerplexityBot": {
       "disallow": [
         "/"
       ],

@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "webmd.com",
   "category": "health",
   "robots_url": "https://webmd.com/robots.txt",
   "http_status": 200,
   "fetch_error": null,
   "bots": {
-    "GPTBot": "blocked",
+    "GPTBot": "partial",
     "ChatGPT-User": "partial",
     "OAI-SearchBot": "partial",
-    "ClaudeBot": "blocked",
+    "ClaudeBot": "partial",
     "Claude-Web": "partial",
     "anthropic-ai": "partial",
     "Google-Extended": "partial",
     "GoogleOther": "partial",
     "Applebot-Extended": "partial",
-    "CCBot": "blocked",
+    "CCBot": "partial",
     "Bytespider": "partial",
     "PerplexityBot": "partial",
     "Perplexity-User": "partial",
@@ -72,25 +72,67 @@
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/covid/cm/new-preventive-drug-covid-expert-insights",
+        "/children/features/new-familial-chylomicronemia-syndrome-treatment-expert-insights-key-facts",
+        "/drugs/updates/orzeyful-oveporexton-adults-narcolepsy",
+        "/skin-problems-and-treatments/psoriasis/features/cm/icotrokinra-new-treatment-psoriasis",
+        "/skin-problems-and-treatments/features/brepocitinib-dermatomyositis-treatment-expert-insights-key-facts",
+        "/drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol",
+        "/lung/copd/copd-ohtuvayre-discussion-guide",
+        "/drugs/updates/ultomiris-igan",
+        "/digestive-disorders/pbc-iqirvo-discussion-guide",
+        "/cancer/lymphoma/cll-jaypirca-discussion-guide",
+        "/parkinsons-disease/parkinsons-gocovri-discussion-guide",
+        "/brain/features/new-treatment-myasthenia-gravis-nipocalimab-expert",
+        "/brain/myasthenia-gravis-imaavy-discussion-guide"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 13
     },
     "ClaudeBot": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/covid/cm/new-preventive-drug-covid-expert-insights",
+        "/children/features/new-familial-chylomicronemia-syndrome-treatment-expert-insights-key-facts",
+        "/drugs/updates/orzeyful-oveporexton-adults-narcolepsy",
+        "/skin-problems-and-treatments/psoriasis/features/cm/icotrokinra-new-treatment-psoriasis",
+        "/skin-problems-and-treatments/features/brepocitinib-dermatomyositis-treatment-expert-insights-key-facts",
+        "/drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol",
+        "/lung/copd/copd-ohtuvayre-discussion-guide",
+        "/drugs/updates/ultomiris-igan",
+        "/digestive-disorders/pbc-iqirvo-discussion-guide",
+        "/cancer/lymphoma/cll-jaypirca-discussion-guide",
+        "/parkinsons-disease/parkinsons-gocovri-discussion-guide",
+        "/brain/features/new-treatment-myasthenia-gravis-nipocalimab-expert",
+        "/brain/myasthenia-gravis-imaavy-discussion-guide"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 13
     },
     "GPTBot": {
       "disallow": [
         "/"
       ],
-      "allow": [],
+      "allow": [
+        "/covid/cm/new-preventive-drug-covid-expert-insights",
+        "/children/features/new-familial-chylomicronemia-syndrome-treatment-expert-insights-key-facts",
+        "/drugs/updates/orzeyful-oveporexton-adults-narcolepsy",
+        "/skin-problems-and-treatments/psoriasis/features/cm/icotrokinra-new-treatment-psoriasis",
+        "/skin-problems-and-treatments/features/brepocitinib-dermatomyositis-treatment-expert-insights-key-facts",
+        "/drugs/updates/lipfendra-enlicitide-daily-pcsk9-inhibitor-pill-to-lower-bad-cholesterol",
+        "/lung/copd/copd-ohtuvayre-discussion-guide",
+        "/drugs/updates/ultomiris-igan",
+        "/digestive-disorders/pbc-iqirvo-discussion-guide",
+        "/cancer/lymphoma/cll-jaypirca-discussion-guide",
+        "/parkinsons-disease/parkinsons-gocovri-discussion-guide",
+        "/brain/features/new-treatment-myasthenia-gravis-nipocalimab-expert",
+        "/brain/myasthenia-gravis-imaavy-discussion-guide"
+      ],
       "total": 1,
-      "total_allow": 0
+      "total_allow": 13
     }
   }
 }

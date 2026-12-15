@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T18:13:37+00:00",
+  "checked_at": "2026-12-15T00:15:09+00:00",
   "domain": "cbsnews.com",
   "category": "news",
   "robots_url": "https://cbsnews.com/robots.txt",
@@ -15,7 +15,7 @@
     "anthropic-ai": "partial",
     "Google-Extended": "partial",
     "GoogleOther": "partial",
-    "Applebot-Extended": "partial",
+    "Applebot-Extended": "blocked",
     "CCBot": "partial",
     "Bytespider": "partial",
     "PerplexityBot": "partial",
@@ -34,7 +34,8 @@
     "DuckAssistBot": "partial"
   },
   "named": [
-    "GPTBot"
+    "GPTBot",
+    "Applebot-Extended"
   ],
   "rules": {
     "*": {
@@ -77,6 +78,14 @@
       ],
       "allow": [],
       "total": 35,
+      "total_allow": 0
+    },
+    "Applebot-Extended": {
+      "disallow": [
+        "/"
+      ],
+      "allow": [],
+      "total": 1,
       "total_allow": 0
     },
     "GPTBot": {
