@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "avito.ru",
   "category": "other",
   "robots_url": "https://avito.ru/robots.txt",
@@ -164,6 +164,7 @@
         "/user/review",
         "/order/",
         "/rewards/",
+        "/rewards?",
         "/avcalls-window",
         "/booking/",
         "/promotions/",
@@ -199,6 +200,7 @@
         "/webview/",
         "/hotel/book/",
         "/lf/",
+        "/verificationView/",
         "*/category*/otzyvy*"
       ],
       "allow": [
@@ -216,7 +218,7 @@
         "/autoteka-report-example$",
         "/autoteka-report-by-identifier"
       ],
-      "total": 163,
+      "total": 165,
       "total_allow": 13
     }
   }

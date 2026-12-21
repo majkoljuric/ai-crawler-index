@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "dell.com",
   "category": "software",
   "robots_url": "https://dell.com/robots.txt",
@@ -66,6 +66,9 @@
         "*/apd/*/quickview$",
         "*pr_rd_page=*",
         "*bvstate=",
+        "/community/it/",
+        "/community/es/",
+        "/community/fr/",
         "/support/community/en/",
         "/support/community/es/",
         "/support/community/fr/",
@@ -910,7 +913,7 @@
         "/en-in*/lp/",
         "/pl-pl*/lp/"
       ],
-      "total": 380,
+      "total": 383,
       "total_allow": 488
     },
     "Bytespider": {

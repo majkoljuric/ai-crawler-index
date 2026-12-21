@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "samsung.com",
   "category": "software",
   "robots_url": "https://samsung.com/robots.txt",
@@ -106,13 +106,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     },
     "ChatGPT-User": {
       "disallow": [
@@ -179,13 +181,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     },
     "GPTBot": {
       "disallow": [
@@ -252,13 +256,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     },
     "Google-Extended": {
       "disallow": [
@@ -325,13 +331,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     },
     "OAI-SearchBot": {
       "disallow": [
@@ -398,13 +406,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     },
     "PerplexityBot": {
       "disallow": [
@@ -471,13 +481,15 @@
         "/co/multistore/co_epp_secret/",
         "/co/multistore/gobierno_co/",
         "/co/multistore/pymes_co/",
+        "/my/multistore/my_smartplan/offers_epp/smartplan/",
+        "/il/multistore/il_eilat_bopis/",
         "/pe/multistore/membersshop/",
         "/cl/multistore/members/",
         "/ca/multistore/offers/back-to-school/",
         "/ca_fr/multistore/offers/back-to-school/"
       ],
       "total": 49,
-      "total_allow": 16
+      "total_allow": 18
     }
   }
 }

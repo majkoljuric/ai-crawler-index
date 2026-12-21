@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "amazonvideo.com",
   "category": "software",
   "robots_url": "https://amazonvideo.com/robots.txt",
@@ -8,7 +8,7 @@
   "fetch_error": null,
   "bots": {
     "GPTBot": "partial",
-    "ChatGPT-User": "blocked",
+    "ChatGPT-User": "partial",
     "OAI-SearchBot": "partial",
     "ClaudeBot": "partial",
     "Claude-Web": "partial",
@@ -34,7 +34,6 @@
     "DuckAssistBot": "blocked"
   },
   "named": [
-    "ChatGPT-User",
     "GoogleOther",
     "CCBot",
     "Bytespider",
@@ -101,14 +100,6 @@
       "total_allow": 0
     },
     "CCBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "ChatGPT-User": {
       "disallow": [
         "/"
       ],

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "yandex.com",
   "category": "software",
   "robots_url": "https://yandex.com/robots.txt",
@@ -236,7 +236,6 @@
         "/games/*?*flags=",
         "/games/*?*inapp_id=",
         "/games/*?*k50id=",
-        "/games/*?*lang=",
         "/games/*?*payload=",
         "/games/*?*pfid=",
         "/games/*?*promo_id=",
@@ -288,7 +287,7 @@
         "/medicine/doctors",
         "/medicine/clinics"
       ],
-      "total": 221,
+      "total": 220,
       "total_allow": 27
     }
   }

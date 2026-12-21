@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "chatgpt.com",
   "category": "software",
   "robots_url": "https://chatgpt.com/robots.txt",
@@ -83,6 +83,7 @@
         "/backend-anon/",
         "/public-api/",
         "/sitemap.xml",
+        "/images-sitemap.xml",
         "/marketing-sitemap.xml",
         "/writing-tools-sitemap.xml",
         "/100chats",
@@ -235,7 +236,7 @@
         "/zh-HK/$"
       ],
       "total": 6,
-      "total_allow": 180
+      "total_allow": 181
     },
     "Bytespider": {
       "disallow": [

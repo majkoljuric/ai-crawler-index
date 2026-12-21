@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "hostinger.com",
   "category": "software",
   "robots_url": "https://hostinger.com/robots.txt",
@@ -73,7 +73,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -275,7 +274,7 @@
       "allow": [
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 220,
+      "total": 219,
       "total_allow": 1
     },
     "CCBot": {
@@ -302,7 +301,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -438,7 +436,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "ChatGPT-User": {
@@ -465,7 +463,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -601,7 +598,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "ClaudeBot": {
@@ -628,7 +625,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -764,7 +760,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "DuckAssistBot": {
@@ -791,7 +787,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -927,7 +922,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "GPTBot": {
@@ -954,7 +949,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1090,7 +1084,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "Google-Extended": {
@@ -1117,7 +1111,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1253,7 +1246,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "OAI-SearchBot": {
@@ -1280,7 +1273,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1416,7 +1408,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "Perplexity-User": {
@@ -1443,7 +1435,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1579,7 +1570,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "PerplexityBot": {
@@ -1606,7 +1597,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1742,7 +1732,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     },
     "YouBot": {
@@ -1769,7 +1759,6 @@
         "/*/cart$",
         "/api-proxy/",
         "/cdn-cgi/",
-        "/cake/",
         "/domain-name-results",
         "/transfer-domain-results",
         "/special/000webhost",
@@ -1905,7 +1894,7 @@
         "/",
         "/cdn-cgi/imagedelivery/"
       ],
-      "total": 153,
+      "total": 152,
       "total_allow": 2
     }
   }

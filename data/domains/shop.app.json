@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "shop.app",
   "category": "ecommerce",
   "robots_url": "https://shop.app/robots.txt",
@@ -45,7 +45,6 @@
         "/home-feed",
         "/interstitial/bag",
         "/interstitial/offers",
-        "/offers-compact",
         "/opt-out/confirm",
         "/shop-cash/boosted-shops",
         "/track/",
@@ -79,7 +78,7 @@
         "/accounts/login$",
         "/accounts/login?"
       ],
-      "total": 37,
+      "total": 36,
       "total_allow": 2
     }
   }

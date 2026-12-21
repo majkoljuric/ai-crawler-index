@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "tabelog.com",
   "category": "other",
   "robots_url": "https://tabelog.com/robots.txt",
@@ -13,7 +13,7 @@
     "ClaudeBot": "partial",
     "Claude-Web": "partial",
     "anthropic-ai": "partial",
-    "Google-Extended": "blocked",
+    "Google-Extended": "partial",
     "GoogleOther": "partial",
     "Applebot-Extended": "partial",
     "CCBot": "partial",
@@ -63,11 +63,20 @@
     },
     "Google-Extended": {
       "disallow": [
-        "/"
+        "/",
+        "/*/dtlrvwlst",
+        "/*/dtlratings",
+        "/*/dtlphotolst"
       ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
+      "allow": [
+        "/en/",
+        "/tw/",
+        "/kr/",
+        "/cn/",
+        "/th/"
+      ],
+      "total": 4,
+      "total_allow": 5
     },
     "YouBot": {
       "disallow": [

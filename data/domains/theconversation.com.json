@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "theconversation.com",
   "category": "other",
   "robots_url": "https://theconversation.com/robots.txt",
@@ -61,6 +61,12 @@
         "/metrics/",
         "/auth/",
         "/content/",
+        "/drafts/",
+        "/promos$",
+        "/promos?",
+        "/promos.json",
+        "/promos/",
+        "/no_js_locale",
         "/comments/*",
         "/sign_in?",
         "/sign_up?",
@@ -73,7 +79,7 @@
         "/pb/*"
       ],
       "allow": [],
-      "total": 13,
+      "total": 19,
       "total_allow": 0
     },
     "Amazonbot": {

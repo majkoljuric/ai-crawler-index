@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-15T00:15:09+00:00",
+  "checked_at": "2026-12-21T14:00:21+00:00",
   "domain": "bfmtv.com",
   "category": "other",
   "robots_url": "https://bfmtv.com/robots.txt",
@@ -12,13 +12,13 @@
     "OAI-SearchBot": "partial",
     "ClaudeBot": "blocked",
     "Claude-Web": "partial",
-    "anthropic-ai": "blocked",
+    "anthropic-ai": "partial",
     "Google-Extended": "partial",
     "GoogleOther": "blocked",
     "Applebot-Extended": "blocked",
     "CCBot": "blocked",
     "Bytespider": "blocked",
-    "PerplexityBot": "blocked",
+    "PerplexityBot": "partial",
     "Perplexity-User": "partial",
     "cohere-ai": "blocked",
     "cohere-training-data-crawler": "blocked",
@@ -26,11 +26,11 @@
     "Omgilibot": "blocked",
     "Amazonbot": "blocked",
     "meta-externalagent": "blocked",
-    "meta-externalfetcher": "blocked",
+    "meta-externalfetcher": "partial",
     "Timpibot": "blocked",
     "YouBot": "blocked",
     "ImagesiftBot": "blocked",
-    "Ai2Bot": "partial",
+    "Ai2Bot": "blocked",
     "DuckAssistBot": "partial"
   },
   "named": [
@@ -38,8 +38,6 @@
     "ChatGPT-User",
     "OAI-SearchBot",
     "ClaudeBot",
-    "Claude-Web",
-    "anthropic-ai",
     "Google-Extended",
     "GoogleOther",
     "Applebot-Extended",
@@ -56,13 +54,15 @@
     "meta-externalfetcher",
     "Timpibot",
     "YouBot",
-    "ImagesiftBot"
+    "ImagesiftBot",
+    "Ai2Bot",
+    "DuckAssistBot"
   ],
   "rules": {
     "*": {
       "disallow": [
         "/mon-compte/",
-        "/code-promo/interstitiel/*"
+        "/code-promo/interstitiel/"
       ],
       "allow": [],
       "total": 2,
@@ -102,49 +102,17 @@
     },
     "ChatGPT-User": {
       "disallow": [
-        "/"
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
       ],
-      "allow": [
-        "/*_AB-*",
-        "/*_AA-*",
-        "/*_AO-*",
-        "/*_DB-*",
-        "/economie/professionnels/*",
-        "/economie/operations/*",
-        "/immobilier/services/*",
-        "/tech/professionnels/*",
-        "/tech/bons-plans/*",
-        "/crypto/services/*",
-        "/economie/replay-emissions/*",
-        "/code-promo/*",
-        "/comparateur/*",
-        "/pratique/*"
-      ],
-      "total": 1,
-      "total_allow": 14
-    },
-    "Claude-Web": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [
-        "/*_AB-*",
-        "/*_AA-*",
-        "/*_AO-*",
-        "/*_DB-*",
-        "/economie/professionnels/*",
-        "/economie/operations/*",
-        "/immobilier/services/*",
-        "/tech/professionnels/*",
-        "/tech/bons-plans/*",
-        "/crypto/services/*",
-        "/economie/replay-emissions/*",
-        "/code-promo/*",
-        "/comparateur/*",
-        "/pratique/*"
-      ],
-      "total": 1,
-      "total_allow": 14
+      "allow": [],
+      "total": 7,
+      "total_allow": 0
     },
     "ClaudeBot": {
       "disallow": [
@@ -162,6 +130,20 @@
       "total": 1,
       "total_allow": 0
     },
+    "DuckAssistBot": {
+      "disallow": [
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
+      ],
+      "allow": [],
+      "total": 7,
+      "total_allow": 0
+    },
     "GPTBot": {
       "disallow": [
         "/"
@@ -175,23 +157,22 @@
         "/"
       ],
       "allow": [
-        "/*_AB-*",
-        "/*_AA-*",
-        "/*_AO-*",
-        "/*_DB-*",
-        "/economie/professionnels/*",
-        "/economie/operations/*",
-        "/immobilier/services/*",
-        "/tech/professionnels/*",
-        "/tech/bons-plans/*",
-        "/crypto/services/*",
-        "/economie/replay-emissions/*",
-        "/code-promo/*",
-        "/comparateur/*",
-        "/pratique/*"
+        "/*_AB-",
+        "/*_AA-",
+        "/*_AO-",
+        "/*_DB-",
+        "/economie/professionnels/",
+        "/economie/operations/",
+        "/immobilier/services/",
+        "/tech/professionnels/",
+        "/tech/bons-plans/",
+        "/crypto/services/",
+        "/code-promo/",
+        "/comparateur/",
+        "/pratique/"
       ],
       "total": 1,
-      "total_allow": 14
+      "total_allow": 13
     },
     "GoogleOther": {
       "disallow": [
@@ -211,56 +192,44 @@
     },
     "OAI-SearchBot": {
       "disallow": [
-        "/"
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
       ],
-      "allow": [
-        "/*_AB-*",
-        "/*_AA-*",
-        "/*_AO-*",
-        "/*_DB-*",
-        "/economie/professionnels/*",
-        "/economie/operations/*",
-        "/immobilier/services/*",
-        "/tech/professionnels/*",
-        "/tech/bons-plans/*",
-        "/crypto/services/*",
-        "/economie/replay-emissions/*",
-        "/code-promo/*",
-        "/comparateur/*",
-        "/pratique/*"
-      ],
-      "total": 1,
-      "total_allow": 14
+      "allow": [],
+      "total": 7,
+      "total_allow": 0
     },
     "Perplexity-User": {
       "disallow": [
-        "/"
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
       ],
-      "allow": [
-        "/*_AB-*",
-        "/*_AA-*",
-        "/*_AO-*",
-        "/*_DB-*",
-        "/economie/professionnels/*",
-        "/economie/operations/*",
-        "/immobilier/services/*",
-        "/tech/professionnels/*",
-        "/tech/bons-plans/*",
-        "/crypto/services/*",
-        "/economie/replay-emissions/*",
-        "/code-promo/*",
-        "/comparateur/*",
-        "/pratique/*"
-      ],
-      "total": 1,
-      "total_allow": 14
+      "allow": [],
+      "total": 7,
+      "total_allow": 0
     },
     "PerplexityBot": {
       "disallow": [
-        "/"
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
       ],
       "allow": [],
-      "total": 1,
+      "total": 7,
       "total_allow": 0
     },
     "Timpibot": {
@@ -272,14 +241,6 @@
       "total_allow": 0
     },
     "YouBot": {
-      "disallow": [
-        "/"
-      ],
-      "allow": [],
-      "total": 1,
-      "total_allow": 0
-    },
-    "anthropic-ai": {
       "disallow": [
         "/"
       ],
@@ -313,10 +274,16 @@
     },
     "meta-externalfetcher": {
       "disallow": [
-        "/"
+        "/mon-compte/",
+        "/code-promo/interstitiel/",
+        "/*_VN-",
+        "/*_VL-",
+        "/*_EN-",
+        "/en-direct/",
+        "/*/en-direct/"
       ],
       "allow": [],
-      "total": 1,
+      "total": 7,
       "total_allow": 0
     }
   }
