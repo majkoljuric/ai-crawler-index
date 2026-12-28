@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-21T14:00:21+00:00",
+  "checked_at": "2026-12-28T15:23:53+00:00",
   "domain": "wikipedia.org",
   "category": "reference",
   "robots_url": "https://wikipedia.org/robots.txt",
@@ -467,10 +467,10 @@
         "/wiki/Wikipedia_talk%3AAdministrator_elections"
       ],
       "allow": [
-        "/w/api.php?action=mobileview&",
         "/w/load.php?",
         "/api/rest_v1/?doc",
-        "/w/rest.php/site/v1/sitemap"
+        "/w/rest.php/site/v1/sitemap",
+        "/wiki/Special:Redirect/page/"
       ],
       "total": 428,
       "total_allow": 4

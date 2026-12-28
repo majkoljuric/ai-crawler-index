@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-21T14:00:21+00:00",
+  "checked_at": "2026-12-28T15:23:53+00:00",
   "domain": "jotform.com",
   "category": "software",
   "robots_url": "https://jotform.com/robots.txt",
@@ -175,6 +175,7 @@
         "/static/feedbackWP.js",
         "*/answers/user-threads?username=",
         "*/form-templates/*?card$",
+        "*/integrations/*?workflows$",
         "*/amp/",
         "/academy/*/verify",
         "/academy/badge",
@@ -195,11 +196,12 @@
         "/API/insight/form/question-actions"
       ],
       "allow": [
+        "/integrations/linkedin?workflows$",
         "/63463511625958",
         "/uploads/page-builder/"
       ],
-      "total": 142,
-      "total_allow": 2
+      "total": 143,
+      "total_allow": 3
     },
     "Applebot-Extended": {
       "disallow": [],
@@ -336,6 +338,7 @@
         "/static/feedbackWP.js",
         "*/answers/user-threads?username=",
         "*/form-templates/*?card$",
+        "*/integrations/*?workflows$",
         "*/amp/",
         "/academy/*/verify",
         "/academy/badge",
@@ -358,10 +361,11 @@
         "/API/insight/form/question-actions"
       ],
       "allow": [
+        "/integrations/linkedin?workflows$",
         "/uploads/page-builder/"
       ],
-      "total": 147,
-      "total_allow": 1
+      "total": 148,
+      "total_allow": 2
     },
     "CCBot": {
       "disallow": [],

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-21T14:00:21+00:00",
+  "checked_at": "2026-12-28T15:23:53+00:00",
   "domain": "vimeo.com",
   "category": "media",
   "robots_url": "https://vimeo.com/robots.txt",
@@ -705,6 +705,7 @@
         "/solutions/",
         "/product/",
         "/video-uploader",
+        "/video-compressor",
         "/upgrade-plan",
         "/enterprise/",
         "/integrations/",
@@ -721,6 +722,7 @@
         "/es/solutions/",
         "/es/product/",
         "/es/video-uploader",
+        "/es/video-compressor",
         "/es/enterprise/",
         "/es/integrations/",
         "/es/blog/",
@@ -736,6 +738,7 @@
         "/fr/solutions/",
         "/fr/product/",
         "/fr/video-uploader",
+        "/fr/video-compressor",
         "/fr/enterprise/",
         "/fr/integrations/",
         "/fr/blog/",
@@ -751,6 +754,7 @@
         "/de/solutions/",
         "/de/product/",
         "/de/video-uploader",
+        "/de/video-compressor",
         "/de/enterprise/",
         "/de/integrations/",
         "/de/blog/",
@@ -766,6 +770,7 @@
         "/pt-br/solutions/",
         "/pt-br/product/",
         "/pt-BR/video-uploader",
+        "/pt-BR/video-compressor",
         "/pt-br/enterprise/",
         "/pt-br/integrations/",
         "/pt-br/blog/",
@@ -781,6 +786,7 @@
         "/ko/solutions/",
         "/ko/product/",
         "/ko/video-uploader",
+        "/ko/video-compressor",
         "/ko/enterprise/",
         "/ko/integrations/",
         "/ko/blog/",
@@ -796,6 +802,8 @@
         "/jp/solutions/",
         "/jp/product/",
         "/jp/video-uploader",
+        "/jp/video-compressor",
+        "/zh-CN/video-compressor",
         "/jp/enterprise/",
         "/jp/integrations/",
         "/jp/blog/",
@@ -809,7 +817,7 @@
         "/jp/$"
       ],
       "total": 1,
-      "total_allow": 106
+      "total_allow": 114
     },
     "Diffbot": {
       "disallow": [
@@ -828,6 +836,7 @@
         "/solutions/",
         "/product/",
         "/video-uploader",
+        "/video-compressor",
         "/upgrade-plan",
         "/enterprise/",
         "/integrations/",
@@ -844,6 +853,7 @@
         "/es/solutions/",
         "/es/product/",
         "/es/video-uploader",
+        "/es/video-compressor",
         "/es/enterprise/",
         "/es/integrations/",
         "/es/blog/",
@@ -859,6 +869,7 @@
         "/fr/solutions/",
         "/fr/product/",
         "/fr/video-uploader",
+        "/fr/video-compressor",
         "/fr/enterprise/",
         "/fr/integrations/",
         "/fr/blog/",
@@ -874,6 +885,7 @@
         "/de/solutions/",
         "/de/product/",
         "/de/video-uploader",
+        "/de/video-compressor",
         "/de/enterprise/",
         "/de/integrations/",
         "/de/blog/",
@@ -889,6 +901,7 @@
         "/pt-br/solutions/",
         "/pt-br/product/",
         "/pt-BR/video-uploader",
+        "/pt-BR/video-compressor",
         "/pt-br/enterprise/",
         "/pt-br/integrations/",
         "/pt-br/blog/",
@@ -904,6 +917,7 @@
         "/ko/solutions/",
         "/ko/product/",
         "/ko/video-uploader",
+        "/ko/video-compressor",
         "/ko/enterprise/",
         "/ko/integrations/",
         "/ko/blog/",
@@ -919,6 +933,8 @@
         "/jp/solutions/",
         "/jp/product/",
         "/jp/video-uploader",
+        "/jp/video-compressor",
+        "/zh-CN/video-compressor",
         "/jp/enterprise/",
         "/jp/integrations/",
         "/jp/blog/",
@@ -932,7 +948,7 @@
         "/jp/$"
       ],
       "total": 1,
-      "total_allow": 106
+      "total_allow": 114
     },
     "Google-Extended": {
       "disallow": [
@@ -943,6 +959,7 @@
         "/solutions/",
         "/product/",
         "/video-uploader",
+        "/video-compressor",
         "/upgrade-plan",
         "/enterprise/",
         "/integrations/",
@@ -959,6 +976,7 @@
         "/es/solutions/",
         "/es/product/",
         "/es/video-uploader",
+        "/es/video-compressor",
         "/es/enterprise/",
         "/es/integrations/",
         "/es/blog/",
@@ -974,6 +992,7 @@
         "/fr/solutions/",
         "/fr/product/",
         "/fr/video-uploader",
+        "/fr/video-compressor",
         "/fr/enterprise/",
         "/fr/integrations/",
         "/fr/blog/",
@@ -989,6 +1008,7 @@
         "/de/solutions/",
         "/de/product/",
         "/de/video-uploader",
+        "/de/video-compressor",
         "/de/enterprise/",
         "/de/integrations/",
         "/de/blog/",
@@ -1004,6 +1024,7 @@
         "/pt-br/solutions/",
         "/pt-br/product/",
         "/pt-BR/video-uploader",
+        "/pt-BR/video-compressor",
         "/pt-br/enterprise/",
         "/pt-br/integrations/",
         "/pt-br/blog/",
@@ -1019,6 +1040,7 @@
         "/ko/solutions/",
         "/ko/product/",
         "/ko/video-uploader",
+        "/ko/video-compressor",
         "/ko/enterprise/",
         "/ko/integrations/",
         "/ko/blog/",
@@ -1034,6 +1056,8 @@
         "/jp/solutions/",
         "/jp/product/",
         "/jp/video-uploader",
+        "/jp/video-compressor",
+        "/zh-CN/video-compressor",
         "/jp/enterprise/",
         "/jp/integrations/",
         "/jp/blog/",
@@ -1047,7 +1071,7 @@
         "/jp/$"
       ],
       "total": 1,
-      "total_allow": 106
+      "total_allow": 114
     },
     "ImagesiftBot": {
       "disallow": [
@@ -1074,6 +1098,7 @@
         "/solutions/",
         "/product/",
         "/video-uploader",
+        "/video-compressor",
         "/upgrade-plan",
         "/enterprise/",
         "/integrations/",
@@ -1090,6 +1115,7 @@
         "/es/solutions/",
         "/es/product/",
         "/es/video-uploader",
+        "/es/video-compressor",
         "/es/enterprise/",
         "/es/integrations/",
         "/es/blog/",
@@ -1105,6 +1131,7 @@
         "/fr/solutions/",
         "/fr/product/",
         "/fr/video-uploader",
+        "/fr/video-compressor",
         "/fr/enterprise/",
         "/fr/integrations/",
         "/fr/blog/",
@@ -1120,6 +1147,7 @@
         "/de/solutions/",
         "/de/product/",
         "/de/video-uploader",
+        "/de/video-compressor",
         "/de/enterprise/",
         "/de/integrations/",
         "/de/blog/",
@@ -1135,6 +1163,7 @@
         "/pt-br/solutions/",
         "/pt-br/product/",
         "/pt-BR/video-uploader",
+        "/pt-BR/video-compressor",
         "/pt-br/enterprise/",
         "/pt-br/integrations/",
         "/pt-br/blog/",
@@ -1150,6 +1179,7 @@
         "/ko/solutions/",
         "/ko/product/",
         "/ko/video-uploader",
+        "/ko/video-compressor",
         "/ko/enterprise/",
         "/ko/integrations/",
         "/ko/blog/",
@@ -1165,6 +1195,8 @@
         "/jp/solutions/",
         "/jp/product/",
         "/jp/video-uploader",
+        "/jp/video-compressor",
+        "/zh-CN/video-compressor",
         "/jp/enterprise/",
         "/jp/integrations/",
         "/jp/blog/",
@@ -1178,7 +1210,7 @@
         "/jp/$"
       ],
       "total": 1,
-      "total_allow": 106
+      "total_allow": 114
     }
   }
 }
